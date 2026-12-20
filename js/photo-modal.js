@@ -8,7 +8,7 @@
     const frame=document.querySelector('#photo-frame');
     const img=document.querySelector('#photo-image');
     const caption=document.querySelector('#photo-caption');
-    const source=document.querySelector('#photo-source');
+
     const prev=document.querySelector('#photo-prev');
     const next=document.querySelector('#photo-next');
     const count=document.querySelector('#photo-count');
@@ -23,9 +23,9 @@
       frame.style.backgroundPosition=photo.position||"center";
       if(photo.generated){frame.setAttribute('role','img');frame.setAttribute('aria-label',photo.alt);img.removeAttribute('src');}
       else{frame.removeAttribute('role');frame.removeAttribute('aria-label');img.src=url;img.alt=photo.alt;}
-      source.textContent=photo.url?'Źródło: '+photo.source:'';
-      source.style.display=photo.url?'':'none';
-      if(photo.url)source.href=photo.url;else source.removeAttribute('href');
+
+
+
       prev.disabled=index===0;next.disabled=index===photos.length-1;
       count.textContent=`${index+1} / ${photos.length}`;
     }

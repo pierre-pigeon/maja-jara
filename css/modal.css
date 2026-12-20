@@ -9,7 +9,6 @@
 .photo-frame.generated-panel{width:min(100%,78dvh);height:auto;margin-inline:auto;aspect-ratio:3/2;background-position:100% 100%;background-size:200% 200%;background-repeat:no-repeat}
 .photo-frame.generated-panel img{display:none}
 .photo-caption{font-size:.95rem;margin-top:12px;color:var(--ink)}
-.photo-source{font-size:.8rem;color:var(--copper);margin-top:6px;display:inline-block}
 .modal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:20px}
 .modal-nav button{background:transparent;color:var(--copper);border-color:var(--line)}
 .modal-nav button:hover{background:#514238}

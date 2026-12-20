@@ -19,7 +19,7 @@ Treść adaptowano z widocznych fragmentów listu Sacrasoul. Dodano humor oraz u
 - js/photos.js: dane zdjęć, źródła i opisy.
 - js/photo-modal.js: dialog, nawigacja, obsługa klawiatury.
 - css/modal.css: układ i responsywność dialogu.
-Zdjęcia 1, 2 i 4 pochodzą z poradnika only-goods.de (link w dialogu). Wizualizacje dawkowania i gaszenia są wygenerowane.
+Zdjęcia 1, 2 i 4 pochodzą z [poradnika only-goods.de](https://www.only-goods.de/raeucherwerk/weihrauch/raeucherkohle-anleitung). Wizualizacje dawkowania i gaszenia są wygenerowane.
 
 ## Kolejna wersja projektu
 Układ redakcyjny: masthead, ilustracja i spis treści, ciągły tekst instrukcji z podglądami.
