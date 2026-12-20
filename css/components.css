@@ -9,17 +9,6 @@ button{font:inherit;cursor:pointer}
 .step-photo span{display:block;margin-top:6px;color:var(--copper);font-size:.78rem;text-decoration:underline;text-underline-offset:3px}
 .photo-crop{background-image:url('../assets/steps/sequence.png');background-size:200% 200%;background-repeat:no-repeat;aspect-ratio:3/2}
 .resin-crop{background-position:0 100%}.extinguish-crop{background-position:100% 100%}
-.timer-section{color:var(--bg);background:#d7ad8a;border:1px solid #e6c2a7}
-.timer-heading{display:flex;justify-content:space-between;align-items:baseline;gap:14px}.timer-heading h2{font-size:1.65rem;letter-spacing:-.03em}.timer-heading p{font-size:.8rem;margin:0;color:#422e23}
-.timer-body{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-top:12px}
-.timer-clock{min-width:0;flex:1}
-output{display:block;font:400 clamp(2.7rem,5vw,4.4rem)/1 var(--heading);font-variant-numeric:tabular-nums;letter-spacing:-.04em}
-.timer-track{height:2px;background:#a97856;margin-top:10px;overflow:hidden}.timer-track div{width:var(--progress-percent,0%);height:100%;background:#241c16;transition:width .2s linear}
-.actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:end}
-.actions button,.modal-nav button{background:var(--bg);border:1px solid var(--bg);color:var(--ink);padding:9px 14px;font-size:.85rem;font-weight:600;white-space:nowrap;transition:background .15s,color .15s}
-.actions button.secondary{background:transparent;color:var(--bg)}
-.actions button:hover{background:#5a3f2a;color:var(--ink)}
-#status{font-size:.78rem;margin:8px 0 0;min-height:1.3em;color:#3e2d22}
-@media(max-width:1050px){.timer-body{align-items:start;flex-direction:column}.actions{justify-content:start;width:100%}.timer-clock{width:100%}.timer-heading{display:block}.timer-heading p{margin-top:4px}}
-@media(max-width:820px){.step-number{font-size:2.1rem}.step-icon img{width:40px;height:40px}.step-photo img,.photo-crop{aspect-ratio:3/2}.timer-section{padding:15px}.timer-body{align-items:stretch}.actions{justify-content:start}}
+.modal-nav button{background:var(--bg);border:1px solid var(--bg);color:var(--ink);padding:9px 14px;font-size:.85rem;font-weight:600;white-space:nowrap;transition:background .15s,color .15s}
+@media(max-width:820px){.step-number{font-size:2.1rem}.step-icon img{width:40px;height:40px}.step-photo img,.photo-crop{aspect-ratio:3/2}}
 .step-icon img{mix-blend-mode:normal}
