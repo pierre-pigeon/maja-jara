@@ -1,0 +1,18 @@
+.photo-dialog{position:fixed;inset:0;margin:auto;padding:20px;width:min(760px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:var(--panel);color:var(--ink);border:1px solid var(--line);box-shadow:0 12px 60px #000b}
+.photo-dialog::backdrop{background:#100d0ae0;backdrop-filter:blur(4px)}
+.modal-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}
+.modal-header h2{font-size:clamp(1.45rem,3vw,2rem)}
+.close-button{width:42px;height:42px;padding:0;font:1.75rem/1 system-ui;background:transparent;color:var(--ink);border:1px solid var(--line);flex:none}
+.close-button:hover{background:#514238}
+.photo-frame{display:flex;justify-content:center;align-items:center;overflow:hidden;background:#191613;min-height:0}
+.photo-frame img{display:block;width:100%;height:auto;max-height:52dvh;object-fit:contain}
+.photo-frame.generated-panel{width:min(100%,78dvh);height:auto;margin-inline:auto;aspect-ratio:3/2;background-position:100% 100%;background-size:200% 200%;background-repeat:no-repeat}
+.photo-frame.generated-panel img{display:none}
+.photo-caption{font-size:.95rem;margin-top:12px;color:var(--ink)}
+.photo-source{font-size:.8rem;color:var(--copper);margin-top:6px;display:inline-block}
+.modal-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:20px}
+.modal-nav button{background:transparent;color:var(--copper);border-color:var(--line)}
+.modal-nav button:hover{background:#514238}
+.modal-nav button:disabled{opacity:.35;cursor:default}
+#photo-count{color:var(--muted);font-size:.85rem}
+@media(max-width:520px){.photo-dialog{padding:14px}.modal-nav button{padding:9px 13px}}
